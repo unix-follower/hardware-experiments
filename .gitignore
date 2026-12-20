@@ -20,7 +20,45 @@ fab/
 
 # Other
 .history
-data/out/
+.tmp/
+data
+
+# Java
+.idea
+.gradle
+
+# Python
+__pycache__
+.venv
+.ruff_cache
+
+# C++
+build/
+vcpkg_installed/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# TS
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 
 # OS files
 .DS_Store

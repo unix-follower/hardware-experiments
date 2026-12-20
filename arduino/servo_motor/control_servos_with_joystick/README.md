@@ -10,5 +10,5 @@
 - Wire 10x
 
 ## References
-- assets/control_servos_with_joystick_20261210_222506.jpg
+- ![Circuit photo](../../../data/hw-experiments/20261210_222506_control_servos_with_joystick.jpg)
 - [Arduino Tutorial 33: Understanding How to Control Servos with a Joystick](https://www.youtube.com/watch?v=KCdoRDDLWgo&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&index=34)

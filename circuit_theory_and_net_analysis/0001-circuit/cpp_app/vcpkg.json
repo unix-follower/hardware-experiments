@@ -1,0 +1,20 @@
+{
+  "dependencies": [
+    {
+      "name": "cxxopts",
+      "version>=": "3.3.1"
+    },
+    {
+      "name": "boost-stacktrace",
+      "version>=": "1.90.0"
+    },
+    {
+      "name": "boost-graph",
+      "version>=": "1.90.0"
+    },
+    {
+      "name": "gtest",
+      "version>=": "1.17.0"
+    } 
+  ]
+}
