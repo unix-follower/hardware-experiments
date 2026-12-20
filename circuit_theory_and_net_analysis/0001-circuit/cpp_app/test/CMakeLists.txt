@@ -1,0 +1,3 @@
+add_executable(circuit1_analysis_app_test circuit1_analysis_app_test.cpp)
+target_link_libraries(circuit1_analysis_app_test PRIVATE circuit1_analysis GTest::gtest GTest::gtest_main)
+gtest_discover_tests(circuit1_analysis_app_test DISCOVERY_TIMEOUT 30)

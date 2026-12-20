@@ -1,0 +1,24 @@
+[project]
+name = "python-app"
+version = "1.0.0"
+description = ""
+readme = "README.md"
+authors = [
+    { name = "Artsem Nikitsenka", email = "artsem_nikitsenka@epam.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "networkx>=3.7",
+]
+
+[project.scripts]
+python-app = "python_app:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "debugpy>=1.8.22",
+]

@@ -6,5 +6,5 @@
 - Wire 2x
 
 ## References
-- assets/blink_led_20261208_200431.jpg
+- ![Circuit photo](../../../data/hw-experiments/20261208_200431_blink_led.jpg)
 - [Arduino Tutorial 3: Understanding How Breadboards Work](https://youtu.be/CfdaJ4z4u4w?list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP&t=1814)
