@@ -384,49 +384,29 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "1/2w"
-		(exclude_from_sim no)
-		(at 121.412 76.708 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "9e456ece-6fd6-44be-958a-4b8a1cf4eadb")
-	)
 	(wire
 		(pts
-			(xy 80.01 76.2) (xy 80.01 80.01)
+			(xy 104.14 77.47) (xy 104.14 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1193ca09-7ca9-40e2-9cb6-0798b7fc5bb1")
+		(uuid "4b103c90-ce32-4c23-bc6f-30ab2636f55c")
 	)
 	(wire
 		(pts
-			(xy 80.01 62.23) (xy 80.01 68.58)
+			(xy 104.14 85.09) (xy 104.14 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "361cfe36-04e1-4eb4-8f74-33b74d617648")
+		(uuid "7815b4fe-0ef2-466c-b1ea-3f1c98dbcad0")
 	)
 	(wire
 		(pts
-			(xy 116.84 80.01) (xy 80.01 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "758d9f63-b70f-4cc9-8d68-1b9f784afb6d")
-	)
-	(wire
-		(pts
-			(xy 116.84 69.85) (xy 116.84 62.23)
+			(xy 104.14 64.77) (xy 104.14 59.69)
 		)
 		(stroke
 			(width 0)
@@ -436,17 +416,27 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 62.23) (xy 80.01 62.23)
+			(xy 80.01 59.69) (xy 104.14 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c1ed97f3-94dc-4ba6-a7e7-c676aa84d413")
+		(uuid "91bf54f0-e282-411c-a24c-b65cbe9a2b0e")
 	)
 	(wire
 		(pts
-			(xy 116.84 74.93) (xy 116.84 80.01)
+			(xy 80.01 59.69) (xy 80.01 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac8b334a-6143-484e-8f72-109979efaf5e")
+	)
+	(wire
+		(pts
+			(xy 104.14 69.85) (xy 104.14 72.39)
 		)
 		(stroke
 			(width 0)
@@ -454,9 +444,29 @@
 		)
 		(uuid "e62d1fae-0c30-4837-8518-ce1135ab783e")
 	)
+	(wire
+		(pts
+			(xy 80.01 90.17) (xy 80.01 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e823d7fa-1423-40ad-aaf3-d99a1fde73da")
+	)
+	(wire
+		(pts
+			(xy 80.01 90.17) (xy 104.14 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f19cae12-cc50-4cbf-afba-b6061806d4aa")
+	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 116.84 72.39 0)
+		(at 104.14 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -465,9 +475,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "76263590-0381-4255-aa0f-77482fca47a9")
-		(property "Reference" "R1"
-			(at 119.38 71.1199 0)
+		(uuid "74d37e3c-da5d-4878-9ad1-b5d6399f78bb")
+		(property "Reference" "R3"
+			(at 106.68 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -477,8 +487,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100Ω"
-			(at 119.38 73.6599 0)
+		(property "Value" "10Ω"
+			(at 106.68 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -489,7 +499,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 116.84 72.39 0)
+			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -500,7 +510,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 72.39 0)
+			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -511,7 +521,89 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 116.84 72.39 0)
+			(at 104.14 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2dd5bc57-a8f2-4c0a-9de7-302dc288d8ca")
+		)
+		(pin "1"
+			(uuid "c9403f8e-5721-4357-b355-7f7b997f178a")
+		)
+		(instances
+			(project "0002-circuit"
+				(path "/e266404c-066c-41df-8ec8-fb94afb36f24"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 104.14 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "76263590-0381-4255-aa0f-77482fca47a9")
+		(property "Reference" "R1"
+			(at 106.68 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10Ω"
+			(at 106.68 68.5799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 104.14 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -538,7 +630,7 @@
 	)
 	(symbol
 		(lib_id "Device:Battery_Cell")
-		(at 80.01 73.66 0)
+		(at 80.01 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -546,10 +638,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b8ba2c9a-a980-4fde-9428-d8a38c00d052")
 		(property "Reference" "BT1"
-			(at 83.82 70.5484 0)
+			(at 83.82 65.4684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -559,8 +650,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Battery_Cell"
-			(at 83.82 73.0884 0)
+		(property "Value" "Battery_Cell 1.5V"
+			(at 82.55 69.596 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -571,7 +662,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 72.136 90)
+			(at 80.01 67.056 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -582,7 +673,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 72.136 90)
+			(at 80.01 67.056 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -593,7 +684,7 @@
 			)
 		)
 		(property "Description" "Single-cell battery"
-			(at 80.01 73.66 0)
+			(at 80.01 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -604,7 +695,7 @@
 			)
 		)
 		(property "Sim.Device" "V"
-			(at 80.01 73.66 0)
+			(at 80.01 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -615,7 +706,7 @@
 			)
 		)
 		(property "Sim.Type" "DC"
-			(at 80.01 73.66 0)
+			(at 80.01 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -626,7 +717,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=+ 2=-"
-			(at 80.01 73.66 0)
+			(at 80.01 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -646,6 +737,88 @@
 			(project "0002-circuit"
 				(path "/e266404c-066c-41df-8ec8-fb94afb36f24"
 					(reference "BT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 104.14 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d863ab42-411a-4fd3-a8bc-e59823fdf61f")
+		(property "Reference" "R2"
+			(at 106.68 73.6599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10Ω"
+			(at 106.68 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8d310a5d-b7d3-4b78-94c9-76f7c324e308")
+		)
+		(pin "1"
+			(uuid "1e75e27a-2253-47da-bd8f-cf636d7f8c89")
+		)
+		(instances
+			(project "0002-circuit"
+				(path "/e266404c-066c-41df-8ec8-fb94afb36f24"
+					(reference "R2")
 					(unit 1)
 				)
 			)

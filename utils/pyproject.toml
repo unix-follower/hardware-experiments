@@ -1,0 +1,22 @@
+[project]
+name = "utils"
+version = "1.0.0"
+description = "The collection of utilities"
+readme = "README.md"
+authors = [
+    { name = "Artsem Nikitsenka", email = "artsem_nikitsenka@epam.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+utils = "utils:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"

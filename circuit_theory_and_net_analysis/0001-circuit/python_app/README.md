@@ -10,7 +10,7 @@ uv tool run ruff check --fix
 ```bash
 uv sync
 source .venv/bin/activate
-input_filepath=$APP_TMP_DIR/0001-circuit-net.xml
+input_filepath=$APP_TMP_DIR/0001-circuit.xml
 uv run python -m debugpy --listen 5678 --wait-for-client -m src.python_app.main $input_filepath
 ```
 ```bash
