@@ -27,7 +27,7 @@ $P = \frac{V^2}{R} = \frac{12^2}{10} = \frac{144}{10} = 14.4\text{ W}$
 
 ### Components
 - Resistor 10R. Tolerance: ±1% 1/4W
-- AAA double sided battery holder 8*1.5V
+- AAA battery holder
 - Duracell AAA LR03/MN2400 1.5V Alkaline
 
 ![Circuit photo](../../data/hw-experiments/20261219_212559-0001-circuit-expt-no-2.jpg)
@@ -48,7 +48,7 @@ GVDA GD188 reading
 |--|
 |~1.280 to 1.300|
 
-![RIGOL exported waveform](../../data/hw-experiments/20261220-0906-RigolDS0-0001-circuit-expt-no-2.csv)
+![RIGOL exported waveform](../../data/hw-experiments/20261220_0906-RigolDS0-0001-circuit-expt-no-2.csv)
 
 ## Experiment No 3
 
@@ -72,13 +72,12 @@ GVDA GD188 reading
 
 ## Graph theory
 ```shell
-alias kicad-cli='/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
-kicad-cli sch export netlist --format kicadxml --output $APP_TMP_DIR/0001-circuit-net.xml 0001-circuit.kicad_sch
+kicad-cli sch export netlist --format kicadxml --output $APP_TMP_DIR/0001-circuit.xml 0001-circuit.kicad_sch
 dot -Tsvg 0001-circuit.dot -o $APP_TMP_DIR/0001-circuit.svg
 ```
 
 ## References
-- [Basic Electronics For Beginners](https://youtu.be/uXr4lXYjXuU?list=PL0o_zxa4K1BV9E-N8tSExU1djL6slnjbL&t=153)
+- [Basic Electronics For Beginners by The Organic Chemistry Tutor](https://youtu.be/uXr4lXYjXuU?list=PL0o_zxa4K1BV9E-N8tSExU1djL6slnjbL&t=153)
 - https://www.omnicalculator.com/physics/ohms-law
 - https://www.inchcalculator.com/ohms-law-calculator/
 - https://www.allaboutcircuits.com/tools/electrical-energy-calculator/

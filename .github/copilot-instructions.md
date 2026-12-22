@@ -19,12 +19,12 @@ mkdir -p data/out; export REPO_ROOT=$(pwd); export DATA_DIR=$REPO_ROOT/data
 cd circuit_theory_and_net_analysis/0001-circuit/
 ```
 - Export netlist (input for all analysis apps):
-  `kicad-cli sch export netlist --format kicadxml --output $DATA_DIR/out/circuit_theory_and_net_analysis/0001-circuit-net.xml 0001-circuit.kicad_sch`
+  `kicad-cli sch export netlist --format kicadxml --output $DATA_DIR/out/circuit_theory_and_net_analysis/0001-circuit.xml 0001-circuit.kicad_sch`
 - Graphviz: `dot -Tsvg 0001-circuit.dot -o $DATA_DIR/out/circuit_theory_and_net_analysis/0001-circuit.svg`
 
 Per app (in `0001-circuit/`):
 - **C++** (`cpp_app/`): `./build.sh build` (clean full build + tests), `./build.sh rebuild`, `./build.sh test`. Single test: `ctest --preset=vcpkg -R <name> --output-on-failure`. Run: `build/src/circuit1_analysis_app`. Format: `git ls-files '*.cpp' '*.hpp' | xargs clang-format -i`.
-- **Python** (`python_app/`): `uv sync`; run `uv run python -m src.python_app.main $DATA_DIR/out/circuit_theory_and_net_analysis/0001-circuit-net.xml`. Format/lint: `uv tool run ruff format` / `uv tool run ruff check --fix`.
+- **Python** (`python_app/`): `uv sync`; run `uv run python -m src.python_app.main $DATA_DIR/out/circuit_theory_and_net_analysis/0001-circuit.xml`. Format/lint: `uv tool run ruff format` / `uv tool run ruff check --fix`.
 - **TypeScript** (`ts_app/`): `npm run dev | build | lint | check-format | format`.
 - **Java** (`java_app/`): Gradle with `application`, `pmd`, `checkstyle` plugins (main class `org.example.hardware.experiments.Circuit1AnalysisApp`); use `gradle run`, `gradle check`.
 

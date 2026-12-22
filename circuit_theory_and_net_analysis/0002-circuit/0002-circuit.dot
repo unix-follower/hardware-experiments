@@ -1,0 +1,12 @@
+graph Circuit_0002 {
+  rankdir=LR;
+  BT1 [label="BT1\nAAA battery holder 1.5V", shape=box];
+  R1  [label="R1\nR=10Ω", shape=box];
+  R2  [label="R2\nR=10Ω", shape=box];
+  R3  [label="R3\nR=10Ω", shape=box];
+
+  BT1 -- R1 [label="Net-(BT1-+)"];
+  BT1 -- R3 [label="Net-(BT1--)"];
+  R1 -- R2 [label="Net-(R1-Pad2)"];
+  R2 -- R3 [label="Net-(R2-Pad2)"];
+}
