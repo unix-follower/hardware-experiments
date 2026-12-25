@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "hw-mcp": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "hw-mcp",
+        "run",
+        "hw-mcp"
+      ]
+    }
+  },
+  "$version": 4
+}
