@@ -17,11 +17,11 @@ export APP_TMP_DIR=$(pwd)/.tmp
 ### Math
 #### Ohm's Law
 $I = \frac{V}{R} = \frac{12V}{10Ω} = 1.2\text{ A} = 1200\text{ mA}$
-#### Power Dissipation
-The resistor overheated, started smoking.
 
-$P = \frac{V^2}{R} = \frac{12^2}{10} = \frac{144}{10} = 14.4\text{ W}$
+$P = \frac{V^2}{R} = \frac{12^2V}{10Ω} = \frac{144}{10} = 14.4\text{ W}$
 
+### Results
+The resistor overheated, started smoking. Too much power.
 
 ## Experiment No 2
 
@@ -36,11 +36,9 @@ $P = \frac{V^2}{R} = \frac{12^2}{10} = \frac{144}{10} = 14.4\text{ W}$
 #### Ohm's Law
 $I = \frac{V}{R} = \frac{1.5V}{10Ω} = 0.15\text{ A} = 150\text{ mA}$
 
-$V = \sqrt{P*R} = \sqrt{\frac{1}{4}*10} = 1.58113883\text{ V}$
-#### Power Dissipation
-Safe to use with that resistor.
+$V = \sqrt{P*R} = \sqrt{\frac{1}{4}W*10Ω} = 1.58113883\text{ V}$
 
-$P = \frac{V^2}{R} = \frac{1.5^2}{10} = \frac{2.25}{10} = 0.225\text{ W}$
+$P = \frac{V^2}{R} = \frac{1.5^2V}{10Ω} = \frac{2.25}{10} = 0.225\text{ W}$
 
 ### Measurements
 GVDA GD188 reading
@@ -49,6 +47,9 @@ GVDA GD188 reading
 |~1.280 to 1.300|
 
 ![RIGOL exported waveform](../../data/hw-experiments/20261220_0906-RigolDS0-0001-circuit-expt-no-2.csv)
+
+### Results
+So much power is safe to use with that resistor.
 
 ## Experiment No 3
 
@@ -60,8 +61,8 @@ GVDA GD188 reading
 ### Math
 #### Ohm's Law
 $I = \frac{V}{R} = \frac{12V}{1000Ω} = 0.012\text{ A} = 12\text{ mA}$
-#### Power Dissipation
-$P = \frac{V^2}{R} = \frac{12^2}{1000} = \frac{144}{1000} = 0.144\text{ W} = 144\text{ mW}$
+
+$P = \frac{V^2}{R} = \frac{12^2V}{1000Ω} = \frac{144}{1000} = 0.144\text{ W} = 144\text{ mW}$
 
 ### Measurements
 GVDA GD188 reading
