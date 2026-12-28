@@ -17,6 +17,15 @@ Make an alias for KiCad CLI
 alias kicad-cli='/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
 ```
 
+## Filesystem commands cheat sheet
+```bash
+ls data/hw-experiments/*0001-circuit*
+```
+Print the whole path
+```bash
+ls -d1 "$PWD/"data/hw-experiments/*0001-circuit*
+```
+
 ## Formula sheet
 ### Kirchhoff's Current Law (KCL)
 Series current rule:
