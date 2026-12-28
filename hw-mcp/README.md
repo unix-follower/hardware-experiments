@@ -7,7 +7,10 @@ uv tool run ruff check --fix
 ```
 
 ## Run in MCP inspector
+[Inspector quickstart](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector#quickstart)
 ```shell
+npx @modelcontextprotocol/inspector
+
 uv run hw-mcp
 # an alternative
 uv run python -m src.hw_mcp.main

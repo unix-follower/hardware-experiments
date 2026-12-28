@@ -15,6 +15,8 @@ export APP_TMP_DIR=$(pwd)/.tmp
 - AAA battery holder
 - Duracell AAA LR03/MN2400 1.5V Alkaline
 
+![Circuit photo](../../data/hw-experiments/20261220_211351-0002-circuit-expt-no-1.jpg)
+
 ### Math
 #### Series resistor rule
 $R_{total} = R_1 + R_2 + R_3 = 10 + 10 + 10 = 30\text{ Ω}$
@@ -45,8 +47,8 @@ $V_{out} = V_{in} * \frac{R}{R_{total}} = 1.5V * \frac{10Ω}{30Ω} = 0.5\text{
 | R2 + R3 | 1000.0 mV | 900.0 mV | −100.0 mV |
 | All 3 (R1 + R2 + R3) | 1500.0 mV | ~1379–1382 mV (avg 1380.5 mV) | −119.5 mV |
 
-- ![RIGOL exported waveform #2](../../data/hw-experiments/20261221_2215-RigolDS0-0002-circuit-expt-no-1.csv)
-- ![RIGOL exported waveform #1](../../data/hw-experiments/20261220_2115-RigolDS0-0002-circuit-expt-no-1.csv)
+- [RIGOL exported waveform #2](../../data/hw-experiments/20261221_2215-RigolDS0-0002-circuit-expt-no-1.csv)
+- [RIGOL exported waveform #1](../../data/hw-experiments/20261220_2115-RigolDS0-0002-circuit-expt-no-1.csv)
 
 ## Graph theory
 ```shell
